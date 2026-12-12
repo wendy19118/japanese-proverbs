@@ -12,10 +12,10 @@
 </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>日語諺語繪本 🌸 150 選 - Design by Wendy</title>
+  <title>日語諺語繪本 🌸 300 選 - Design by Wendy</title>
 <!-- LINE / 社群預覽卡片設定 -->
-    <meta property="og:title" content="日語諺語繪本 🌸 150 選" />
-    <meta property="og:description" content="精選 150 則日語諺語互動測驗與解析" />
+    <meta property="og:title" content="日語諺語繪本 🌸 300 選" />
+    <meta property="og:description" content="精選日語諺語互動學習與測驗（支援四次會考分區複習）" />
     <meta property="og:image" content="https://wendy19118.github.io/japanese-proverbs/apple-touch-icon.png" />
     <meta property="og:url" content="https://wendy19118.github.io/japanese-proverbs/" />
 <!-- iPhone 主畫面圖示設定 -->
@@ -63,7 +63,7 @@
 
     .header-area {
       text-align: center;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .main-title {
@@ -84,6 +84,54 @@
       font-size: 0.85rem;
       font-weight: 700;
       letter-spacing: 1px;
+    }
+
+    /* 四次會考分頁切換列 */
+    .exam-tabs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+
+    .exam-tab-btn {
+      padding: 7px 4px;
+      border: 2px solid var(--border-dark);
+      border-radius: 11px;
+      background: #fff;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--text-main);
+      cursor: pointer;
+      box-shadow: 0 2px 0 var(--border-dark);
+      transition: all 0.1s ease;
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    .exam-tab-btn:active {
+      transform: translateY(2px);
+      box-shadow: none;
+    }
+
+    .exam-tab-btn.active-1 {
+      background: #65a58e;
+      color: #fff;
+    }
+
+    .exam-tab-btn.active-2 {
+      background: #e06a55;
+      color: #fff;
+    }
+
+    .exam-tab-btn.active-3 {
+      background: #3b82f6;
+      color: #fff;
+    }
+
+    .exam-tab-btn.active-4 {
+      background: #8b5cf6;
+      color: #fff;
     }
 
     .nav-bar {
@@ -126,6 +174,7 @@
 
     .group-select {
       flex: 1;
+      min-width: 0;
       padding: 8px 6px;
       border: 2px solid var(--border-dark);
       border-radius: 12px;
@@ -206,6 +255,44 @@
       border-radius: 2px;
       box-shadow: 0 2px 4px rgba(0,0,0,0.08);
       opacity: 0.95;
+    }
+
+    .exam-badge-row {
+      text-align: center;
+      margin-bottom: 4px;
+    }
+
+    .exam-badge {
+      display: inline-block;
+      padding: 2px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+    }
+
+    .exam-badge-1 {
+      background: #e6f4ea;
+      color: #276749;
+      border: 1.5px solid #9ae6b4;
+    }
+
+    .exam-badge-2 {
+      background: #fff0f3;
+      color: #9b2c2c;
+      border: 1.5px solid #feb2b2;
+    }
+
+    .exam-badge-3 {
+      background: #ebf8ff;
+      color: #2b6cb0;
+      border: 1.5px solid #90cdf4;
+    }
+
+    .exam-badge-4 {
+      background: #faf5ff;
+      color: #6b46c1;
+      border: 1.5px solid #d6bcfa;
     }
 
     .proverb-header {
@@ -306,31 +393,43 @@
 
     .cover-view {
       text-align: center;
-      padding: 24px 10px 10px;
+      padding: 20px 10px 10px;
     }
 
     .cover-welcome {
       font-size: 1.35rem;
       font-weight: 800;
       color: #cf5656;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .cover-sub {
-      font-size: 0.96rem;
+      font-size: 0.95rem;
       color: #4a5568;
-      margin-bottom: 24px;
-      line-height: 1.5;
+      margin-bottom: 18px;
+      line-height: 1.6;
+    }
+
+    .cover-active-pill {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 3px 14px;
+      border-radius: 999px;
+      background: #fff5f5;
+      border: 1.5px solid #feb2b2;
+      color: #9b2c2c;
+      font-size: 0.84rem;
+      font-weight: 800;
     }
 
     .cover-action-btn {
       width: 100%;
       padding: 13px 16px;
-      font-size: 1.05rem;
+      font-size: 1.03rem;
       font-weight: 800;
       border: 2px solid var(--border-dark);
       border-radius: 14px;
-      margin-bottom: 12px;
+      margin-bottom: 11px;
       cursor: pointer;
       display: flex;
       align-items: center;
@@ -363,6 +462,11 @@
     .btn-errors-large {
       background: #d97706;
       color: #fff;
+    }
+
+    .btn-all-large {
+      background: #fbf8f3;
+      color: var(--text-main);
     }
 
     .quiz-view {
@@ -460,8 +564,16 @@
 
 <div class="app-container">
   <div class="header-area">
-    <h1 class="main-title">日語諺語繪本 🌸 150 選</h1>
-    <div class="wendy-badge">🌸 Design by Wendy ✎ · v2.0</div>
+    <h1 class="main-title" id="mainTitle">日語諺語繪本 🌸 300 選</h1>
+    <div class="wendy-badge">🌸 Design by Wendy ✎ · v2.4</div>
+  </div>
+
+  <!-- 四次會考獨立分區按鈕 -->
+  <div class="exam-tabs" id="examTabs">
+    <button class="exam-tab-btn active-1" data-exam="第一次會考" onclick="selectExam('第一次會考')">第一次會考</button>
+    <button class="exam-tab-btn" data-exam="第二次會考" onclick="selectExam('第二次會考')">第二次會考</button>
+    <button class="exam-tab-btn" data-exam="第三次會考" onclick="selectExam('第三次會考')">第三次會考</button>
+    <button class="exam-tab-btn" data-exam="第四次會考" onclick="selectExam('第四次會考')">第四次會考</button>
   </div>
 
   <div class="nav-bar">
@@ -484,11 +596,12 @@
     
     <div id="viewCover" class="cover-view">
       <div class="cover-welcome">歡迎來到諺語繪本 ✨</div>
-      <div class="cover-sub">收錄 150 條生活與考試必備日語慣用語</div>
-      <button class="cover-action-btn btn-study-large" onclick="startStudyMode()">📖 開始學習</button>
-      <button class="cover-action-btn btn-quiz-large" onclick="startQuizMode()">🎯 雙語基礎測驗</button>
-      <button class="cover-action-btn btn-jp-large" onclick="startJpQuizMode()">🇯🇵 全日文實戰專區</button>
+      <div class="cover-sub" id="coverSub"></div>
+      <button class="cover-action-btn btn-study-large" id="coverBtnStudy" onclick="startStudyMode()">📖 開始學習</button>
+      <button class="cover-action-btn btn-quiz-large" id="coverBtnQuiz" onclick="startQuizMode()">🎯 雙語基礎測驗</button>
+      <button class="cover-action-btn btn-jp-large" id="coverBtnJp" onclick="startJpQuizMode()">🇯🇵 全日文實戰專區</button>
       <button class="cover-action-btn btn-errors-large" id="coverBtnErrors" onclick="switchToErrors()">📕 錯題特訓專區</button>
+      <button class="cover-action-btn btn-all-large" id="coverBtnAll" onclick="switchToAllGrandReview()">🎲 全部總複習</button>
     </div>
 
     <div id="viewStudy" style="display: none;">
@@ -507,11 +620,11 @@
 
 <!-- 載入資料庫檔案 -->
 <script src="data.js"></script>
-<script src="data .js"></script>
 
 <script>
   /* 錯題本儲存鍵名 */
   const ERROR_STORAGE_KEY = 'wendy_proverbs_errors_v2';
+  const ALL_EXAMS = ['第一次會考', '第二次會考', '第三次會考', '第四次會考'];
 
   /* 讀取錯題記錄：格式為 { id: streakCount } */
   function getErrorMap() {
@@ -550,11 +663,13 @@
     }
   }
 
-  /* 方案 A：精確平假名發音解析 (從 ruby 與 rt 抽取) */
+  /* 方案 A：精確平假名發音解析 (從 ruby 與 rt 抽取，並自動修正助詞 は -> わ) */
   function extractKanaFromRuby(html) {
     if (!html) return '';
+    // 若 HTML 中 </ruby> 後方緊接助詞「は」（且非 はず/はね/はさ/はえ 等詞首），先標記為「わ」供語音引擎正確發音
+    const markedHtml = html.replace(/<\/ruby>は(?![ずねさえら])/g, '</ruby>わ');
     const temp = document.createElement('div');
-    temp.innerHTML = html;
+    temp.innerHTML = markedHtml;
     const rubies = temp.querySelectorAll('ruby');
     rubies.forEach(ruby => {
       const rts = Array.from(ruby.querySelectorAll('rt')).map(rt => rt.textContent.trim()).join('');
@@ -563,8 +678,8 @@
     return temp.textContent.replace(/\s+/g, '').trim();
   }
 
-  function playAudio(kanjiHtml, fallbackText) {
-    let textToSpeak = extractKanaFromRuby(kanjiHtml);
+  function playAudio(kanjiHtml, fallbackText, speechOverride) {
+    let textToSpeak = speechOverride || extractKanaFromRuby(kanjiHtml);
     if (!textToSpeak) textToSpeak = fallbackText || '';
     window.speechSynthesis.cancel();
     const utterance = new SpeechSynthesisUtterance(textToSpeak);
@@ -573,8 +688,15 @@
     window.speechSynthesis.speak(utterance);
   }
 
+  function playCurrentCardAudio() {
+    const item = currentGroupList[currentIndex];
+    if (!item) return;
+    playAudio(item.kanji, item.kanjiPlain, item.speech);
+  }
+
   /* 全域狀態 */
-  let currentScope = '1'; // 'all', 'errors', 或 '1' ~ '15'
+  let currentExam = '第一次會考';
+  let currentScope = '1'; // 'exam_all', 'exam_errors', 'grand_all', 'grand_errors', 或 localDay 數字字串 (1..15)
   let currentGroupList = [];
   let currentIndex = 0;
 
@@ -588,73 +710,192 @@
   let jpQuizScore = 0;
   let isJpAnswered = false;
 
+  function getExamIndex(examName) {
+    const idx = ALL_EXAMS.indexOf(examName);
+    return idx >= 0 ? idx + 1 : 1;
+  }
+
+  function getExamBadgeClass(examLabel) {
+    const num = getExamIndex(examLabel);
+    return `exam-badge exam-badge-${num}`;
+  }
+
+  function getExamItems(examName) {
+    return proverbsData.filter(item => item.exam === examName);
+  }
+
+  function getScopeDisplayName(scope) {
+    if (scope === 'grand_all') return `全部總複習 (${proverbsData.length}題)`;
+    if (scope === 'grand_errors') return '全部錯題特訓';
+    if (scope === 'exam_all') return `${currentExam}・全範圍`;
+    if (scope === 'exam_errors') return `${currentExam}・錯題`;
+    const dayNum = parseInt(scope);
+    return `${currentExam}・Day ${dayNum}`;
+  }
+
   function init() {
     if (typeof proverbsData === 'undefined' || proverbsData.length === 0) {
       alert("請確保 index.html 與 data.js 放在同一個資料夾內！");
       return;
     }
-    // 自動修正資料欄位相容性
+
+    // 自動為每次會考獨立計算從 001 開始的題號 (localNo) 與從 Day 1 開始的天數 (localDay)
+    const examCounters = {};
     proverbsData.forEach(item => {
       if (!item.group && item.day) item.group = item.day;
+      if (!item.exam) item.exam = '第一次會考';
+      examCounters[item.exam] = (examCounters[item.exam] || 0) + 1;
+      item.localNo = examCounters[item.exam];
+      item.localDay = Math.ceil(item.localNo / 10);
     });
 
-    initGroupDropdown();
-    loadScope('1');
-    showCoverView();
+    const totalCount = proverbsData.length;
+    document.title = `日語諺語繪本 🌸 ${totalCount} 選 - Design by Wendy`;
+    const mainTitle = document.getElementById('mainTitle');
+    if (mainTitle) mainTitle.innerText = `日語諺語繪本 🌸 ${totalCount} 選`;
+
+    // 預設停留在目前最新有題目的會考
+    const availableExams = ALL_EXAMS.filter(ex => getExamItems(ex).length > 0);
+    const defaultExam = availableExams.length > 0 ? availableExams[availableExams.length - 1] : '第一次會考';
+    selectExam(defaultExam, true);
   }
 
-  function initGroupDropdown() {
+  function updateExamTabsUI() {
+    const btns = document.querySelectorAll('#examTabs .exam-tab-btn');
+    btns.forEach(btn => {
+      const ex = btn.getAttribute('data-exam');
+      btn.classList.remove('active-1', 'active-2', 'active-3', 'active-4');
+      if (ex === currentExam) {
+        btn.classList.add(`active-${getExamIndex(ex)}`);
+      }
+    });
+  }
+
+  function selectExam(examName, stayOnCover = false) {
+    currentExam = examName;
+    document.getElementById('keywordInput').value = '';
+    updateExamTabsUI();
+    buildDropdownForExam(examName);
+
+    const examItems = getExamItems(examName);
+    if (examItems.length > 0) {
+      loadScope('1');
+    } else {
+      loadScope('exam_all');
+    }
+
+    updateCoverSummary();
+    if (stayOnCover) {
+      showCoverView();
+    } else {
+      startStudyMode();
+    }
+  }
+
+  function buildDropdownForExam(examName) {
     const sel = document.getElementById('groupSelect');
     sel.innerHTML = '';
+    const examItems = getExamItems(examName);
 
-    const optAll = document.createElement('option');
-    optAll.value = 'all';
-    optAll.innerText = '🎲 全 150 題綜合';
-    sel.appendChild(optAll);
-
-    const optErr = document.createElement('option');
-    optErr.value = 'errors';
-    optErr.id = 'optErrors';
-    optErr.innerText = '📕 錯題專區';
-    sel.appendChild(optErr);
-
-    for (let i = 1; i <= 15; i++) {
-      const startNum = String((i - 1) * 10 + 1).padStart(3, '0');
-      const endNum = String(i * 10).padStart(3, '0');
-      const opt = document.createElement('option');
-      opt.value = String(i);
-      opt.innerText = `Day ${i} (${startNum} - ${endNum})`;
-      sel.appendChild(opt);
+    if (examItems.length === 0) {
+      const optEmpty = document.createElement('option');
+      optEmpty.value = 'exam_all';
+      optEmpty.innerText = `🚧 ${examName}（尚未新增）`;
+      sel.appendChild(optEmpty);
+      updateDropdownLabels();
+      return;
     }
+
+    const startNum = String(examItems[0].localNo).padStart(3, '0');
+    const endNum = String(examItems[examItems.length - 1].localNo).padStart(3, '0');
+
+    const optExamAll = document.createElement('option');
+    optExamAll.value = 'exam_all';
+    optExamAll.innerText = `📚 本次全範圍 (${startNum} - ${endNum})`;
+    sel.appendChild(optExamAll);
+
+    const optExamErr = document.createElement('option');
+    optExamErr.value = 'exam_errors';
+    optExamErr.id = 'optExamErrors';
+    optExamErr.innerText = `📕 本次錯題`;
+    sel.appendChild(optExamErr);
+
+    const days = [...new Set(examItems.map(it => it.localDay))].sort((a, b) => a - b);
+    days.forEach(d => {
+      const dItems = examItems.filter(it => it.localDay === d);
+      const sNum = String(dItems[0].localNo).padStart(3, '0');
+      const eNum = String(dItems[dItems.length - 1].localNo).padStart(3, '0');
+      const opt = document.createElement('option');
+      opt.value = String(d);
+      opt.innerText = `Day ${d} (${sNum} - ${eNum})`;
+      sel.appendChild(opt);
+    });
+
     updateDropdownLabels();
   }
 
   function updateDropdownLabels() {
     const errMap = getErrorMap();
-    const count = Object.keys(errMap).length;
-    const optErr = document.getElementById('optErrors');
-    if (optErr) {
-      optErr.innerText = `📕 錯題專區 (${count})`;
+    const totalErrCount = Object.keys(errMap).length;
+    const examItems = getExamItems(currentExam);
+    const examErrCount = examItems.filter(it => errMap[it.id] !== undefined).length;
+
+    const optExamErr = document.getElementById('optExamErrors');
+    if (optExamErr) {
+      optExamErr.innerText = `📕 本次錯題 (${examErrCount})`;
     }
     const coverBtnErr = document.getElementById('coverBtnErrors');
     if (coverBtnErr) {
-      coverBtnErr.innerText = `📕 錯題特訓專區 (${count} 題)`;
+      coverBtnErr.innerText = `📕 全部錯題特訓 (${totalErrCount} 題)`;
     }
+  }
+
+  function updateCoverSummary() {
+    const totalCount = proverbsData.length;
+    const examItems = getExamItems(currentExam);
+    const coverSub = document.getElementById('coverSub');
+    if (coverSub) {
+      if (examItems.length > 0) {
+        const sNum = String(examItems[0].localNo).padStart(3, '0');
+        const eNum = String(examItems[examItems.length - 1].localNo).padStart(3, '0');
+        coverSub.innerHTML = `共收錄 ${totalCount} 條日語諺語・分為四次會考<br><span class="cover-active-pill">目前選擇：${currentExam}（No.${sNum}–${eNum}）</span>`;
+      } else {
+        coverSub.innerHTML = `共收錄 ${totalCount} 條日語諺語・分為四次會考<br><span class="cover-active-pill">目前選擇：${currentExam}（題庫建置中）</span>`;
+      }
+    }
+
+    const btnStudy = document.getElementById('coverBtnStudy');
+    const btnQuiz = document.getElementById('coverBtnQuiz');
+    const btnJp = document.getElementById('coverBtnJp');
+    const btnAll = document.getElementById('coverBtnAll');
+
+    if (btnStudy) btnStudy.innerText = `📖 開始學習（${currentExam}）`;
+    if (btnQuiz) btnQuiz.innerText = `🎯 雙語測驗（${currentExam}）`;
+    if (btnJp) btnJp.innerText = `🇯🇵 全日文實戰（${currentExam}）`;
+    if (btnAll) btnAll.innerText = `🎲 全部總複習（全 ${totalCount} 題）`;
   }
 
   function loadScope(scope) {
     currentScope = scope;
-    document.getElementById('groupSelect').value = scope;
+    const sel = document.getElementById('groupSelect');
+    if ([...sel.options].some(o => o.value === scope)) {
+      sel.value = scope;
+    }
     currentIndex = 0;
 
-    if (scope === 'all') {
+    if (scope === 'grand_all') {
       currentGroupList = [...proverbsData];
-    } else if (scope === 'errors') {
+    } else if (scope === 'grand_errors') {
       const errMap = getErrorMap();
       currentGroupList = proverbsData.filter(item => errMap[item.id] !== undefined);
+    } else if (scope === 'exam_all') {
+      currentGroupList = getExamItems(currentExam);
+    } else if (scope === 'exam_errors') {
+      const errMap = getErrorMap();
+      currentGroupList = getExamItems(currentExam).filter(item => errMap[item.id] !== undefined);
     } else {
-      const gNum = parseInt(scope);
-      currentGroupList = proverbsData.filter(item => item.group === gNum);
+      const dayNum = parseInt(scope);
+      currentGroupList = getExamItems(currentExam).filter(item => item.localDay === dayNum);
     }
   }
 
@@ -664,12 +905,18 @@
   }
 
   function switchToErrors() {
-    loadScope('errors');
+    loadScope('grand_errors');
+    startStudyMode();
+  }
+
+  function switchToAllGrandReview() {
+    loadScope('grand_all');
     startStudyMode();
   }
 
   function showCoverView() {
     updateDropdownLabels();
+    updateCoverSummary();
     document.getElementById('viewCover').style.display = 'block';
     document.getElementById('viewStudy').style.display = 'none';
     document.getElementById('viewQuiz').style.display = 'none';
@@ -689,11 +936,17 @@
     const navRow = document.getElementById('studyNavRow');
 
     if (currentGroupList.length === 0) {
-      if (currentScope === 'errors') {
+      if (currentScope === 'grand_errors' || currentScope === 'exam_errors') {
         container.innerHTML = `
           <div class="empty-hint">
             🎉 太棒了！目前沒有待複習的錯題！<br>
             <span style="font-size:0.9rem; color:#718096; font-weight:normal;">在測驗中答錯的題目會自動收集到這裡喔～</span>
+          </div>`;
+      } else if (getExamItems(currentExam).length === 0) {
+        container.innerHTML = `
+          <div class="empty-hint">
+            🚧 ${currentExam}題庫建置中 🌸<br>
+            <span style="font-size:0.9rem; color:#718096; font-weight:normal;">未來新增「${currentExam}」題目後，這裡就會自動顯示該次會考的學習卡片與測驗囉！</span>
           </div>`;
       } else {
         container.innerHTML = '<div class="empty-hint">找不到相關題目 🐾</div>';
@@ -706,10 +959,17 @@
     const item = currentGroupList[currentIndex];
     if (!item) return;
 
+    const examLabel = item.exam || '第一次會考';
+    const examBadgeClass = getExamBadgeClass(examLabel);
+    const numStr = String(item.localNo || item.id).padStart(3, '0');
+
     container.innerHTML = `
+      <div class="exam-badge-row">
+        <span class="${examBadgeClass}">📌 ${examLabel} · Day ${item.localDay} · No.${numStr}</span>
+      </div>
       <div class="proverb-header">
         <div class="proverb-kanji">${item.kanji}</div>
-        <button class="audio-circle-btn" onclick="playAudio('${item.kanji.replace(/'/g, "\\'")}', '${item.kanjiPlain}')" title="聆聽發音">🔊</button>
+        <button class="audio-circle-btn" onclick="playCurrentCardAudio()" title="聆聽發音">🔊</button>
       </div>
 
       <div class="content-section">
@@ -759,6 +1019,7 @@
     }
 
     const filtered = proverbsData.filter(item => 
+      (item.exam && item.exam.toLowerCase().includes(keyword)) ||
       (item.kanjiPlain && item.kanjiPlain.toLowerCase().includes(keyword)) ||
       (item.kanji && item.kanji.toLowerCase().includes(keyword)) ||
       (item.meaning && item.meaning.toLowerCase().includes(keyword)) ||
@@ -791,28 +1052,35 @@
   /* 隨機抽取候選池並打亂 */
   function getQuizPool() {
     let pool = [];
-    if (currentScope === 'all') {
+    if (currentScope === 'grand_all') {
       pool = [...proverbsData];
-    } else if (currentScope === 'errors') {
+    } else if (currentScope === 'grand_errors') {
       const errMap = getErrorMap();
       pool = proverbsData.filter(item => errMap[item.id] !== undefined);
+    } else if (currentScope === 'exam_all') {
+      pool = getExamItems(currentExam);
+    } else if (currentScope === 'exam_errors') {
+      const errMap = getErrorMap();
+      pool = getExamItems(currentExam).filter(item => errMap[item.id] !== undefined);
     } else {
-      const gNum = parseInt(currentScope);
-      pool = proverbsData.filter(item => item.group === gNum);
+      const dayNum = parseInt(currentScope);
+      pool = getExamItems(currentExam).filter(item => item.localDay === dayNum);
     }
 
-    // 隨機洗牌
     pool.sort(() => Math.random() - 0.5);
-
-    // 每次測驗最多抽 10 題
     return pool.slice(0, 10);
   }
 
   /* 雙語基礎測驗模式 */
   function startQuizMode() {
+    if (getExamItems(currentExam).length === 0 && !currentScope.startsWith('grand_')) {
+      alert(`${currentExam}的題庫尚未新增喔！請先切換到「第一次會考」或「第二次會考」。🌸`);
+      return;
+    }
+
     const pool = getQuizPool();
     if (pool.length === 0) {
-      if (currentScope === 'errors') {
+      if (currentScope === 'grand_errors' || currentScope === 'exam_errors') {
         alert("太棒了！目前沒有錯題可以測驗喔！🌸");
       } else {
         alert("目前範圍沒有可測驗的題目。");
@@ -881,7 +1149,7 @@
       `).join('');
     }
 
-    const scopeLabel = currentScope === 'all' ? '綜合測驗' : (currentScope === 'errors' ? '錯題特訓' : `Day ${currentScope}`);
+    const scopeLabel = getScopeDisplayName(currentScope);
 
     view.innerHTML = `
       <div class="quiz-progress-text">${scopeLabel}・第 ${quizIndex + 1} / ${quizQuestions.length} 題</div>
@@ -961,9 +1229,14 @@
   }
 
   function startJpQuizMode() {
+    if (getExamItems(currentExam).length === 0 && !currentScope.startsWith('grand_')) {
+      alert(`${currentExam}的題庫尚未新增喔！請先切換到「第一次會考」或「第二次會考」。🌸`);
+      return;
+    }
+
     const pool = getQuizPool();
     if (pool.length === 0) {
-      if (currentScope === 'errors') {
+      if (currentScope === 'grand_errors' || currentScope === 'exam_errors') {
         alert("太棒了！目前沒有錯題可以測驗喔！🌸");
       } else {
         alert("目前範圍沒有可測驗的題目。");
@@ -1001,7 +1274,7 @@
     }
 
     const q = jpQuizQuestions[jpQuizIndex];
-    const scopeLabel = currentScope === 'all' ? '総合実戦' : (currentScope === 'errors' ? '弱点特訓' : `Day ${currentScope}`);
+    const scopeLabel = (currentScope === 'grand_errors' || currentScope === 'exam_errors') ? '弱点特訓' : getScopeDisplayName(currentScope);
 
     view.innerHTML = `
       <div class="quiz-progress-text">${scopeLabel}・第 ${jpQuizIndex + 1} / ${jpQuizQuestions.length} 問</div>
